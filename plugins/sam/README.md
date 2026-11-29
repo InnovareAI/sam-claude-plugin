@@ -2,6 +2,10 @@
 
 Sam, the AI Sales Manager, inside Claude. This plugin connects your Sam workspace and makes Claude use Sam first for anything about selling or outreach.
 
+## What's new in 1.3.2
+
+- **"What's missing in my Knowledge Base?"** Claude now reads Sam's coverage for each Knowledge section and answers with every section's state, right in the chat.
+
 ## What's new in 1.3.1
 
 - **Sam runs the interview.** Sam asks one question at a time: who your buyers are, what problem brings them to you, and what you offer. A thin answer gets one sharper follow-up. Then come triggers and your offer, with short choices where the options are clear.

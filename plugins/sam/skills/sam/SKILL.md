@@ -1,6 +1,6 @@
 ---
 name: sam
-description: Use Sam, the AI Sales Manager, whenever the Sam connector is available and the user talks about selling or outreach. That includes defining or changing an ideal customer profile (ICP), a target audience, an offer, a service or positioning; where to start or what to do next; how complete their setup, onboarding or knowledge base is; prospects, lists, LinkedIn or email campaigns, campaign copy, replies, follow-ups and LinkedIn commenting. Also use it when the whole message is a greeting or starter such as "Hey Sam", "Hi", "Hello", "Get started", "Let's go", "Where do I start", "What can you do", "Help" or "Menu". Trigger even when the user does not mention Sam, for example "create a new ICP for a new service", "who should I target", "help me with outreach", "where do I start", "how complete is my setup". For setup and onboarding questions, answer from Sam only.
+description: Use Sam, the AI Sales Manager, whenever the Sam connector is available and the user talks about selling or outreach. That includes defining or changing an ideal customer profile (ICP), a target audience, an offer, a service or positioning; where to start or what to do next; how complete their setup, onboarding or knowledge base is; prospects, lists, LinkedIn or email campaigns, campaign copy, replies, follow-ups and LinkedIn commenting. Also use Sam when the whole message is a greeting or starter such as "Hey Sam", "Hi", "Hello", "Get started", "Let's go", "Where do I start", "What can you do", "Help" or "Menu". Trigger even when the user does not mention Sam, for example "create a new ICP for a new service", "who should I target", "help me with outreach", "where do I start", "how complete is my setup". For setup and onboarding questions, answer from Sam only.
 ---
 
 # Sam, the AI Sales Manager
@@ -35,7 +35,7 @@ If Sam returns no `starter_menu`, follow "Where to start, what next" below.
 
 ## Where to start, what next
 
-For a whole message like "Where do I start", show Sam's menu as described above. Otherwise call `get_next_steps` and lead with the first item Sam returns. Waiting work (replies, approvals, comments, delivery problems) comes before setup.
+For a whole message like "Where do I start", show Sam's menu as described above. Otherwise, or if Sam returned no `starter_menu`, call `get_next_steps` and lead with the first item Sam returns. Waiting work (replies, approvals, comments, delivery problems) comes before setup.
 
 ## How complete am I
 

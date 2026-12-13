@@ -1,6 +1,6 @@
 ---
 name: sam
-description: Use Sam, the AI Sales Manager, whenever the Sam connector is available and the user talks about selling or outreach. That includes defining or changing an ideal customer profile (ICP), a target audience, an offer, a service or positioning; where to start or what to do next; how complete their setup, onboarding or knowledge base is; prospects, lists, LinkedIn or email campaigns, campaign copy, replies, follow-ups and LinkedIn commenting. Trigger even when the user does not mention Sam, for example "create a new ICP for a new service", "who should I target", "help me with outreach", "where do I start", "how complete is my setup". For setup and onboarding questions, answer from Sam only.
+description: Use Sam, the AI Sales Manager, whenever the Sam connector is available and the user talks about selling or outreach. That includes defining or changing an ideal customer profile (ICP), a target audience, an offer, a service or positioning; where to start or what to do next; how complete their setup, onboarding or knowledge base is; prospects, lists, LinkedIn or email campaigns, campaign copy, replies, follow-ups and LinkedIn commenting. Also use it when the whole message is a greeting or starter such as "Hey Sam", "Hi", "Hello", "Get started", "Let's go", "Where do I start", "What can you do", "Help" or "Menu". Trigger even when the user does not mention Sam, for example "create a new ICP for a new service", "who should I target", "help me with outreach", "where do I start", "how complete is my setup". For setup and onboarding questions, answer from Sam only.
 ---
 
 # Sam, the AI Sales Manager
@@ -10,6 +10,19 @@ Sam leads. You are the interface to Sam, not a replacement for it. Use the Sam c
 ## Fresh start for every conversation
 
 Each conversation may be for a different business or client. Use only what the user says in this conversation and what Sam returns for the connected workspace. Do not bring in facts about a business, client, ICP, offer or campaign from memory or earlier conversations unless the user asks you to.
+
+## Greetings and starters: show Sam's menu
+
+When the user's whole message is a greeting or a start phrase, such as "Hey Sam", "Hi", "Hello", "Good morning", "Get started", "Let's go", "Start", "Where do I start", "What can you do", "Help" or "Menu":
+
+1. Call `get_next_steps` with `starter_menu: true` and nothing else.
+2. Show only the `starter_menu` text Sam returns, exactly as returned: the numbered options, ending with "What do you want to do now?". Add nothing before or after it.
+3. Never answer from general knowledge, never list capabilities Sam did not return, never add options of your own, and never ask the user where to work.
+4. When the user picks a number or names an option, do that item with Sam's tools.
+
+A message that starts with a greeting but asks for something real, such as "Hi, import this list" or "Hey Sam, how did my campaign do?", is not a starter. Handle the request normally.
+
+If Sam returns no `starter_menu`, follow "Where to start, what next" below.
 
 ## New ICP, audience, offer or service
 
@@ -22,7 +35,7 @@ Each conversation may be for a different business or client. Use only what the u
 
 ## Where to start, what next
 
-Call `get_next_steps` and lead with the first item Sam returns. Waiting work (replies, approvals, comments, delivery problems) comes before setup.
+For a whole message like "Where do I start", show Sam's menu as described above. Otherwise call `get_next_steps` and lead with the first item Sam returns. Waiting work (replies, approvals, comments, delivery problems) comes before setup.
 
 ## How complete am I
 

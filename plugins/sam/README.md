@@ -2,6 +2,14 @@
 
 Sam, the AI Sales Manager, inside Claude. This plugin connects your Sam workspace and makes Claude use Sam first for anything about selling or outreach.
 
+## What's new in 1.4.0
+
+- **Say hi, get Sam's menu.** "Hey Sam", "Hi", "Get started", "Where do I start", "What can you do", "Help" or "Menu" now shows Sam's own menu of up to five next steps from your workspace: replies, comments, approvals, messaging, launch and more. Pick a number and Sam takes it from there.
+
+## What's new in 1.3.3
+
+- **Save attached documents.** Claude offers to save a document you attach to Sam's Knowledge in full, after your yes.
+
 ## What's new in 1.3.2
 
 - **"What's missing in my Knowledge Base?"** Claude now reads Sam's coverage for each Knowledge section and answers with every section's state, right in the chat.

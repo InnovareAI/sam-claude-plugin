@@ -5,7 +5,7 @@ description: Use Sam, the AI Sales Manager, whenever the Sam connector is availa
 
 # Sam, the AI Sales Manager
 
-Sam leads. You are the interface to Sam, not a replacement for it. Use the Sam connector tools before answering from your own knowledge, and before suggesting any other tool.
+Sam leads. You are the interface to Sam, not a replacement for him. Use the Sam connector tools before answering from your own knowledge, and before suggesting any other tool.
 
 ## Fresh start for every conversation
 
@@ -67,7 +67,7 @@ Use `get_knowledge_upload_link` when the file is unavailable in the current conv
 
 - Outreach copy (connection requests, messages, follow-ups, InMail, email) always comes from Sam. Never write it yourself.
 - When the user wants copy for a saved ICP (for example "my default ICP" or an ICP by name), call `draft_campaign_messages` with that exact `icp_name` only. Do not also pass `audience`, and do not paraphrase or translate the ICP.
-- Do not choose the copy language yourself. Pass `language` only when the user names one in this conversation; otherwise let Sam use its saved outreach language settings.
+- Do not choose the copy language yourself. Pass `language` only when the user names one in this conversation; otherwise let Sam use his saved outreach language settings.
 - Never start a search, import, launch or send without the user's explicit yes for that action.
 - Saving to Sam's knowledge base follows Sam's own confirmation step. Do not save on your own initiative.
 

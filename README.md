@@ -20,4 +20,3 @@ Perplexity and Grok take the same skill file: [`plugins/sam/skills/sam/SKILL.md`
 
 - **Perplexity:** open Plugins, choose Add custom, then Upload plugin or skill, and pick `SKILL.md`. In an organization, an admin may need to allow uploads or add it to the organization's plugins.
 - **Grok:** open Skills, choose to upload a skill, and pick `SKILL.md`.
-

@@ -4,7 +4,7 @@ Sam, the AI Sales Manager, inside Claude. This plugin connects your Sam workspac
 
 ## What's new in 1.4.2
 
-- **"Hi" always gets Sam's menu.** A plain greeting such as "Hi", "Hey" or "Hello" now reliably opens Sam's menu instead of a generic hello.
+- **Plain "Hi" opens Sam's menu.** A greeting on its own, such as "Hi", "Hey" or "Hello", now opens Sam's menu instead of a generic hello.
 
 ## What's new in 1.4.1
 

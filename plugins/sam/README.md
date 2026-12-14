@@ -2,6 +2,13 @@
 
 Sam, the AI Sales Manager, inside Claude. This plugin connects your Sam workspace and makes Claude use Sam first for anything about selling or outreach.
 
+## What's new in 1.4.1
+
+- **Copy straight away.** Ask for campaign copy and Sam drafts it at once, without setup questions first.
+- **Clear answers when copy cannot be done.** If Sam cannot draft or change copy, Claude says what is in the way in one sentence and does not retry a change that may already be saved.
+- **No accidental archiving.** Claude shows what archiving does, suggests pausing instead, and archives only after you confirm.
+- **Exact numbers.** List counts come from Sam's full totals, never from a partial page, and campaign size comes from Sam's campaign tools.
+
 ## What's new in 1.4.0
 
 - **Say hi, get Sam's menu.** "Hey Sam", "Hi", "Get started", "Where do I start", "What can you do", "Help" or "Menu" now shows Sam's own menu of up to five next steps from your workspace: replies, comments, approvals, messaging, launch and more. Pick a number and Sam takes it from there.

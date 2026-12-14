@@ -2,6 +2,10 @@
 
 Sam, the AI Sales Manager, inside Claude. This plugin connects your Sam workspace and makes Claude use Sam first for anything about selling or outreach.
 
+## What's new in 1.4.2
+
+- **"Hi" always gets Sam's menu.** A plain greeting such as "Hi", "Hey" or "Hello" now reliably opens Sam's menu instead of a generic hello.
+
 ## What's new in 1.4.1
 
 - **Copy straight away.** Ask for campaign copy and Sam drafts it at once, without setup questions first.

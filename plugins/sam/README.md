@@ -5,9 +5,9 @@ Sam, the AI Sales Manager, inside Claude. This plugin connects your Sam workspac
 ## What's new in 1.4.1
 
 - **Copy straight away.** Ask for campaign copy and Sam drafts it at once, without setup questions first.
-- **Clear answers when something cannot be done.** If Sam cannot draft or change something, Claude says what is in the way in one sentence and does not retry a change that may already be saved.
-- **Archiving is safe.** Claude shows what archiving does, suggests pausing instead, and archives only after you confirm.
-- **Exact numbers.** List and campaign counts come from Sam's full totals, never from a partial page.
+- **Clear answers when copy cannot be done.** If Sam cannot draft or change copy, Claude says what is in the way in one sentence and does not retry a change that may already be saved.
+- **No accidental archiving.** Claude shows what archiving does, suggests pausing instead, and archives only after you confirm.
+- **Exact numbers.** List counts come from Sam's full totals, never from a partial page, and campaign size comes from Sam's campaign tools.
 
 ## What's new in 1.4.0
 

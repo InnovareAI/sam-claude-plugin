@@ -2,6 +2,10 @@
 
 Sam, the AI Sales Manager, inside Claude. This plugin connects your Sam workspace and makes Claude use Sam first for anything about selling or outreach.
 
+## What's new in 1.4.4
+
+- **Lists waiting for review count too.** A total across your prospect lists now includes lists that are still waiting for review.
+
 ## What's new in 1.4.3
 
 - **Totals across all your lists.** Ask how many people are in your prospect lists and the assistant reads every list before answering, instead of stopping after the first few pages.

@@ -1,6 +1,6 @@
 {
   "name": "sam",
-  "version": "1.4.3",
+  "version": "1.4.4",
   "description": "Sam, the AI Sales Manager: connects your Sam workspace and makes Claude use Sam's interview, campaigns and outreach first.",
   "author": { "name": "InnovareAI" },
   "homepage": "https://sam.innovareai.com"
